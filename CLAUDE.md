@@ -15,6 +15,8 @@ This branch is Burooj working alone. Every message in a session here is from B, 
 - **Everything settled here is a (B) position.** Nothing here becomes "agreed" until Ashar has weighed in, through an issue, the shared branch, or a call.
 - **Wayfinder maps from this branch** are titled with a `[B solo]` prefix, and their Notes say "Solo map: B's positions only, not agreed with A." The issues are visible on the shared tracker, so Ashar can tell them apart.
 - **When merging this branch into a shared one,** leave this section out and keep the shared-session rules from the target branch.
+- **Ashar has stepped back for now** (B, 2026-12-04). He hasn't left the project. Don't wait on him. Build the bible so it can be shown to him later ("until we can show off to Ashar how cool our ideas are").
+- **How the agent contributes** (B, 2026-12-04): mostly by drawing ideas out of B through questions. Grilling comes first. Bring your own ideas too, but as a secondary voice, and mark each one as the agent's so the bible stays recognisably B's.
 
 ## Where things go
 
