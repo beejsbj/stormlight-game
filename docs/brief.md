@@ -69,6 +69,7 @@ B named three reference points to steer by `[17:49]` `[19:31]`:
 - **Adapt the books directly.** For the demo, follow one section of the books closely (A `[23:58]`, B `[24:03]`). Ashar joked they could later "retcon it… [and] be like, 'This is our story'" `[24:06]`.
 - **Fixed story for the demo:** "we are only two people, so we have to be fixed story" (A `[22:39]`). B agreed (`[22:51]` `[24:03]`), after floating "a little bit of flexibility" via the Cosmere RPG's skeleton adventures `[23:28]`.
 - **Casual-friendly**, like E33: Ashar's point, and B "completely agree[s]" (`[24:54]` `[25:19]`).
+  - **B has since reversed this (solo, 2026-12-04, not agreed with A).** "I don't want to consider the masses and [get] diluted. I'm trying to go for [a] pure gamey experience and closest to source." The first players are B and Ashar. Each mode can be deep, and relearning between modes is accepted. See the wayfinder map, issue #1.
 - **Level-ups should feel big.** This is Ashar's complaint about E33 and Persona `[21:25]` `[28:01]`; B: "that is very satisfying" `[21:36]`.
 - **No consumable hoarding**; control the difficulty curve `[19:42]`–`[20:28]`.
 - **Skeleton or prototype before theorising** (A `[33:02]`, B `[33:26]`).
